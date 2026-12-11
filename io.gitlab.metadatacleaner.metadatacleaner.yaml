@@ -71,8 +71,8 @@ modules:
             sources:
               - type: git
                 url: https://github.com/exiftool/exiftool.git
-                tag: '13.60'
-                commit: 980409314fddbd83d9092b5c160fafab7f67fd52
+                tag: '13.68'
+                commit: 1cef14ec900a945ee20867c5c409ea2b6dd85481
                 x-checker-data:
                   type: git
                   tag-pattern: ^(\d+\.\d+[02468])$
@@ -145,8 +145,8 @@ modules:
             sources:
               - type: git
                 url: https://gitlab.freedesktop.org/poppler/poppler.git
-                tag: poppler-26.11.0
-                commit: 82301134e41c86b4d65f652020c0059081211f38
+                tag: poppler-26.12.0
+                commit: 68d8cab99a4445b8064c406fef16457b79f1e4ff
                 x-checker-data:
                   type: git
                   tag-pattern: ^poppler-([\d\.]+)$
